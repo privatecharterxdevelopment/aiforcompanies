@@ -619,21 +619,32 @@ export default function Home() {
               </div>
             </div>
 
-            {/* STATS */}
+            {/* MARKETING CAMPAIGN CTA */}
             <div className="max-w-6xl mx-auto mb-20">
-              <div className="bg-neutral-50 rounded-2xl border border-neutral-200 p-8 md:p-12 grid grid-cols-2 md:grid-cols-4 gap-8">
-                {[
-                  { value: "200+", label: "Automations Delivered", icon: <Users size={18} /> },
-                  { value: "42%", label: "Avg. Cost Savings", icon: <TrendingUp size={18} /> },
-                  { value: "1-2w", label: "Avg. Delivery Time", icon: <Clock size={18} /> },
-                  { value: "24/7", label: "Support Included", icon: <Headphones size={18} /> },
-                ].map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <div className="flex justify-center mb-2 text-neutral-400">{stat.icon}</div>
-                    <div className="text-3xl font-bold text-neutral-900">{stat.value}</div>
-                    <div className="text-sm text-neutral-400 mt-1">{stat.label}</div>
+              <div className="rounded-2xl overflow-hidden border border-neutral-200 flex flex-col md:flex-row">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80"
+                  alt="Marketing"
+                  className="w-full md:w-[420px] lg:w-[500px] h-56 md:h-auto object-cover shrink-0"
+                />
+                <div className="flex-1 bg-white px-8 md:px-10 py-8 md:py-10 flex flex-col justify-center">
+                  <h3 className="text-xl md:text-2xl font-bold text-neutral-900 mb-2">
+                    Create your first marketing campaign
+                  </h3>
+                  <p className="text-neutral-500 text-sm mb-6">
+                    Gain global attention and convert — website, ads &amp; SEO in one place.
+                  </p>
+                  <div>
+                    <a
+                      href="/campaign"
+                      className="rainbow-border relative inline-flex items-center gap-2 px-6 py-3 bg-neutral-900 text-white rounded-xl font-semibold hover:bg-neutral-800 transition-all duration-300"
+                    >
+                      Launch Campaign
+                      <ArrowRight size={18} />
+                    </a>
                   </div>
-                ))}
+                </div>
               </div>
             </div>
 
